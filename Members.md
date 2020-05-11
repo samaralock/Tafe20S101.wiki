@@ -1,3 +1,5 @@
-Luke Busuttil - feat_AppointmentInfo</br>
-Samara Lock - feat_ContactDetails</br>
+Luke Busuttil - feat_AppointmentInfo
+
+Samara Lock - feat_ContactDetails
+
 Uzma Mansoor - feat_PersonalInfo
