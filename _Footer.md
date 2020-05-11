@@ -1,1 +1,1 @@
-Visit our [https://samaralock.github.io/Tafe20S101/](WEBSITE) for more information.
+Visit our [WEBSITE](https://samaralock.github.io/Tafe20S101/) for more information.
